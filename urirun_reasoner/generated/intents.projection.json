@@ -1,0 +1,110 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "business.offer.prepare_from_existing_context",
+      "name": "business.offer.prepare_from_existing_context",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://business.offer.prepare_from_existing_context"
+    },
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "content.campaign.from_video_and_docs",
+      "name": "content.campaign.from_video_and_docs",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://content.campaign.from_video_and_docs"
+    },
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "content.linkedin.from_youtube",
+      "name": "content.linkedin.from_youtube",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://content.linkedin.from_youtube"
+    },
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "deadline.procurement.multi_vendor_outreach",
+      "name": "deadline.procurement.multi_vendor_outreach",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://deadline.procurement.multi_vendor_outreach"
+    },
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "hardware.prototype.rfq",
+      "name": "hardware.prototype.rfq",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://hardware.prototype.rfq"
+    },
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "hardware.research.purchase.document",
+      "name": "hardware.research.purchase.document",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://hardware.research.purchase.document"
+    },
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "office.work.perform_on_node_or_fallback",
+      "name": "office.work.perform_on_node_or_fallback",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://office.work.perform_on_node_or_fallback"
+    },
+    {
+      "content_sha256": "sha256:111be5f0512b99aae396138361396a5e3949d753cbec6491756a5c6045d1cb44",
+      "effects": [
+        "read"
+      ],
+      "id": "procurement.fiverr.pcb",
+      "name": "procurement.fiverr.pcb",
+      "source_id": "REASONER_INTENTS",
+      "source_kind": "poa-process",
+      "source_path": "urirun_reasoner/intent_catalog.yaml",
+      "uri": "poa-process://procurement.fiverr.pcb"
+    }
+  ],
+  "entry_count": 8,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "REASONER_INTENTS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_reasoner/intent-catalog.registry.policy",
+  "spec_sha256": "sha256:76347811645cfb0937968be0fa8989f97caf88771a92b9b06c78587722c58cdc",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}

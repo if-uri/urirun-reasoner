@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:1b714513c6ee82571cac5674dc91e9c749b71a0f2dcb854d4994edbd69f0b644",
+  "entryCount": 8,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:b7f627acf54054a6eab715e8c6d9597e5681f4f7d037afd5d47503b02b44c798",
+      "format": "toon@1",
+      "path": "urirun_reasoner/generated/intents.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "REASONER_INTENTS_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:5faa771868665f2a7b8023a516b5bdb9d21603b3a5e52d9f66773fe61dc311f5",
+  "source": "urirun_reasoner/intent-catalog.registry.policy",
+  "specSha256": "sha256:76347811645cfb0937968be0fa8989f97caf88771a92b9b06c78587722c58cdc",
+  "target": "urirun_reasoner/generated/intents.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.poa/registry/v1"
+}

@@ -1,0 +1,10 @@
+# wellmanifest.registry/toon@1 projection=REASONER_INTENTS_V1 schema=wellmanifest.poa/registry/v1
+entries[8]{id,uri,source_kind,effects}:
+  business.offer.prepare_from_existing_context,poa-process://business.offer.prepare_from_existing_context,poa-process,read
+  content.campaign.from_video_and_docs,poa-process://content.campaign.from_video_and_docs,poa-process,read
+  content.linkedin.from_youtube,poa-process://content.linkedin.from_youtube,poa-process,read
+  deadline.procurement.multi_vendor_outreach,poa-process://deadline.procurement.multi_vendor_outreach,poa-process,read
+  hardware.prototype.rfq,poa-process://hardware.prototype.rfq,poa-process,read
+  hardware.research.purchase.document,poa-process://hardware.research.purchase.document,poa-process,read
+  office.work.perform_on_node_or_fallback,poa-process://office.work.perform_on_node_or_fallback,poa-process,read
+  procurement.fiverr.pcb,poa-process://procurement.fiverr.pcb,poa-process,read
