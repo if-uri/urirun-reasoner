@@ -1,0 +1,31 @@
+DOCUMENT URIRUN_REASONER_INTENT_CATALOG
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for if-uri/urirun-reasoner intent catalog"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE REASONER_INTENTS
+  KIND = "poa-process"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "intents"
+  ROOTS = ["urirun_reasoner/intent_catalog.yaml"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION REASONER_INTENTS_V1
+  SCHEMA = "wellmanifest.poa/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "urirun_reasoner/generated/intents.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["id"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-INTENT-001 TYPE REQUIRED
+WHEN ENTRY.ID != ""
+DO INCLUDE TARGET = REASONER_INTENTS_V1
